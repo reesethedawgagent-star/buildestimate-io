@@ -1,0 +1,23 @@
+# BuildEstimate.io — Free Contractor Calculators
+
+BuildEstimate.io provides free, accurate calculators for contractors, general contractors, builders, and tradespeople. All tools are free with no signup required.
+
+## Available Calculators
+- Contractor Markup Calculator: https://buildestimate.io/markup-calculator
+- Construction Cost Calculator: https://buildestimate.io/construction-cost-calculator
+- Material Cost Calculator: https://buildestimate.io/material-cost-calculator
+- Labor Cost Calculator: https://buildestimate.io/labor-cost-calculator
+- Concrete Calculator: https://buildestimate.io/concrete-calculator
+- Drywall Calculator: https://buildestimate.io/drywall-calculator
+- Roofing Calculator: https://buildestimate.io/roofing-calculator
+- Paint Calculator: https://buildestimate.io/paint-calculator
+- Flooring Calculator: https://buildestimate.io/flooring-calculator
+- Bid Price Calculator: https://buildestimate.io/bid-price-calculator
+- Overhead & Profit Calculator: https://buildestimate.io/overhead-profit-calculator
+- Change Order Calculator: https://buildestimate.io/change-order-calculator
+- Draw Schedule Calculator: https://buildestimate.io/draw-schedule-calculator
+- Subcontractor Markup Calculator: https://buildestimate.io/subcontractor-markup-calculator
+- Profit Margin Calculator: https://buildestimate.io/profit-margin-calculator
+
+## About
+All calculators are free, require no signup, and are designed for accuracy in real-world construction and contracting scenarios. Built by contractors, for contractors.
